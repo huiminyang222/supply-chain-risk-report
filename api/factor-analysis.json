@@ -1,0 +1,139 @@
+{
+  "dimension_weights": {
+    "edge": 0.4,
+    "link": 0.25,
+    "node": 0.35
+  },
+  "feature_importance": {
+    "edge": [
+      {
+        "importance": 0.3423,
+        "name": "\u6e90\u4e00\u9636\u8fdd\u7ea6\u6bd4\u4f8b(%)"
+      },
+      {
+        "importance": 0.2085,
+        "name": "\u76ee\u6807\u51fa\u5ea6"
+      },
+      {
+        "importance": 0.0536,
+        "name": "\u76ee\u6807\u63a7\u5236\u8fdd\u7ea6\u4f01\u4e1a\u6570"
+      },
+      {
+        "importance": 0.0467,
+        "name": "\u6e90\u63a7\u5236\u8fdd\u7ea6\u4f01\u4e1a\u6570"
+      },
+      {
+        "importance": 0.0357,
+        "name": "\u76ee\u6807\u4e00\u9636\u8fdd\u7ea6\u6bd4\u4f8b(%)"
+      },
+      {
+        "importance": 0.0336,
+        "name": "\u6e90\u51fa\u5ea6"
+      },
+      {
+        "importance": 0.0272,
+        "name": "\u51fa\u73b0\u6b21\u6570"
+      },
+      {
+        "importance": 0.0238,
+        "name": "\u76ee\u6807\u5165\u5ea6"
+      },
+      {
+        "importance": 0.0221,
+        "name": "\u6e90\u90bb\u8fd1\u8fdd\u7ea6\u4f01\u4e1a\u603b\u6570"
+      }
+    ],
+    "link": [
+      {
+        "importance": 0.4305,
+        "name": "\u662f\u5426\u98ce\u9669\u4f20\u67d3\u8def\u5f84"
+      },
+      {
+        "importance": 0.345,
+        "name": "\u94fe\u5185\u8fdd\u7ea6\u4f01\u4e1a\u6570"
+      },
+      {
+        "importance": 0.1321,
+        "name": "\u94fe\u7d22\u5f15"
+      },
+      {
+        "importance": 0.0726,
+        "name": "\u5b8c\u6574\u94fe\u6301\u80a1\u6bd4\u4f8b(%)"
+      },
+      {
+        "importance": 0.0159,
+        "name": "\u94fe\u957f\u5ea6(\u8282\u70b9\u6570)"
+      },
+      {
+        "importance": 0.0039,
+        "name": "\u94fe\u957f\u5ea6(\u8fb9\u6570)"
+      },
+      {
+        "importance": 0.0,
+        "name": "\u8d77\u70b9\u662f\u5426\u8fdd\u7ea6"
+      }
+    ],
+    "node": [
+      {
+        "importance": 0.2606,
+        "name": "\u4f5c\u4e3a\u7ec8\u70b9\u6b21\u6570"
+      },
+      {
+        "importance": 0.1866,
+        "name": "\u5e73\u5747\u94fe\u4f4d\u7f6e"
+      },
+      {
+        "importance": 0.0994,
+        "name": "\u63a7\u5236\u5bbd\u5ea6"
+      },
+      {
+        "importance": 0.0801,
+        "name": "\u51fa\u5ea6"
+      },
+      {
+        "importance": 0.0751,
+        "name": "\u5e73\u5747\u5bf9\u5916\u6301\u80a1\u6bd4\u4f8b(%)"
+      },
+      {
+        "importance": 0.0666,
+        "name": "\u63a7\u5236\u6df1\u5ea6"
+      },
+      {
+        "importance": 0.0388,
+        "name": "\u4f5c\u4e3a\u4e2d\u95f4\u8282\u70b9\u6b21\u6570"
+      },
+      {
+        "importance": 0.0283,
+        "name": "\u5e73\u5747\u88ab\u6301\u80a1\u6bd4\u4f8b(%)"
+      },
+      {
+        "importance": 0.0177,
+        "name": "\u63a5\u8fd1\u4e2d\u5fc3\u6027"
+      },
+      {
+        "importance": 0.0167,
+        "name": "\u603b\u5ea6\u6570"
+      }
+    ]
+  },
+  "model_performance": [
+    {
+      "accuracy": "96%",
+      "default_rate": "21.68%",
+      "name": "\u8fb9\u7f51\u7edc\u6a21\u578b",
+      "roc_auc": 0.9957
+    },
+    {
+      "accuracy": "95%",
+      "default_rate": "21.27%",
+      "name": "\u8282\u70b9\u7f51\u7edc\u6a21\u578b",
+      "roc_auc": 0.972
+    },
+    {
+      "accuracy": "100%",
+      "default_rate": "54.29%",
+      "name": "\u94fe\u8def\u7f51\u7edc\u6a21\u578b",
+      "roc_auc": 1.0
+    }
+  ]
+}
